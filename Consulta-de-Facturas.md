@@ -1,6 +1,6 @@
 ## Consulta de facturas ##
 Este servicio brinda la posibilidad de consultar las facturas procesadas por braavos. El feature cuenta con paginado (una factura es un item de la página) el cual puede ser manipulado por el consumidor para tratar con una margen de datos acotado. Este páginado está administrado por dos variables:
-* limit: cantidad de resultados a visuaizar. Si al request no se pasa un parámetro, este tomará por default el valor máximo de 100.
+* limit: cantidad de resultados a visuaizar. Si al request no se pasa un parámetro, este tomará por default el valor máximo de 50.
 * offset: si al request no se le pasa este parámetro, este tomará por default el valor 0.
 * total (informativo): muestra el total de "paginas" tomando como size de página el valor configurado en el limit.
 
