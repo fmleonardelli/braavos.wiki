@@ -11,5 +11,12 @@ Esta decisión se tomó teniendo en cuenta los requerimientos iniciales, en vers
 
 - [Estado de Usuario](https://github.com/fmleonardelli/braavos/wiki/Estado-de-usuario)
 
+### Entorno de prueba
+Braavos se encuentra alojado en un servidor gratuito https://braavos-invoices.herokuapp.com/health
+
+Ver path en apartado de servicios.
+
+Para pruebas, tener en cuenta, que Braavos está conectado a una base de datos mongo y a un servicio de mensajeria Kafka; y todas están en clouds diferentes. 
+
 
 
