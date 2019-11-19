@@ -3,16 +3,16 @@ Este servicio, brinda la posibilidad de que un consumidor informe de un pago. Ac
 ### Detalle del servicio 
 URL: 
                                                                                   
-                                                   http://localhost:8081/payments/v1
-                                                   http://localhost:8081/payments
+          http://localhost:8081/payments/v1
+          http://localhost:8081/payments
 
 
 Request type:                                                                     
                                                                
-                                                                 POST
+          POST
 
 Body:
  
-                                                    userId: String
-                                                    currency: String
-                                                    amount: Double
+          userId: String
+          currency: String
+          amount: Double
