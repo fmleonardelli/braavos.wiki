@@ -7,55 +7,55 @@ Este servicio brinda la posibilidad de consultar las facturas procesadas por bra
 ### Detalle del servicio
 URL:
 
-                                                      localhost:8081/invoices
+          localhost:8081/invoices
 
 Tipo de request
 
-                                                               GET
+          GET
 
 Filtros(Query Params): 
 
                                                       
-                                                      user_id: Option[String]
-                                                      date_from: Option[String]
-                                                      date_to: Option[String]
-                                                      limit: Option[Int]
-                                                      offset_ Option[Int]
+          user_id: Option[String]
+          date_from: Option[String]
+          date_to: Option[String]
+          limit: Option[Int]
+          offset_ Option[Int]
 
 Output: 
  
 
-                                           {
-                                             "items": [
-                                                       { 
-                                                        "user_id": String,
-                                                        "period_date": LocalDate,
-                                                        "charges": [
-                                                              {
-                                                                "event_id": String,
-                                                                "event_type": String,
-                                                                "amount": Double,
-                                                                "currency": String,
-                                                                "date": String,
-                                                                "conversion_factor": Option of {
-                                                                        "date": Instant,
-                                                                        "value": Double
-                                                                },
-                                                                "payments": [
-                                                                     {
-                                                                      "date": Instant,
-                                                                      "amount_in_charge": Double,
-                                                                      "currency": String,
-                                                                      "original_amount": Double,
-                                                                      "conversion_factor": null
-                                                                     }
-                                                                 ]
-                                                              }
-                                                          ]
-                                                       }
-                                                      ],
-                                               "offset": Int,
-                                               "limit": Int,
-                                               "total": Int
-                                             }
+          {
+           "items": [
+                     { 
+                      "user_id": String,
+                      "period_date": LocalDate,
+                      "charges": [
+                                  {
+                                   "event_id": String,
+                                   "event_type": String,
+                                   "amount": Double,
+                                   "currency": String,
+                                   "date": String,
+                                   "conversion_factor": Option of {
+                                                                   "date": Instant,
+                                                                   "value": Double
+                                                                  },
+                                   "payments": [
+                                                {
+                                                 "date": Instant,
+                                                 "amount_in_charge": Double,
+                                                 "currency": String,
+                                                 "original_amount": Double,
+                                                 "conversion_factor": null
+                                                }
+                                               ]
+                                              }
+                                             ]
+                                            }
+                                           ],
+           "offset": Int,
+           "limit": Int,
+           "total": Int
+          }
             
